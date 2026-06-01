@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--타이틀-->
+  <link rel="stylesheet" href="css.css">
+  <title>회원가입</title>
+</head>
+
+<body>
+<form>
+<!--p align="왼쪽, 오른쪽, 가운데"로 정렬-->
+
+
+<h1 align="center">회원가입</h1>
+<p align="left">
+<a href="main.html" class="mb">메인</a>
+</p>
+
+
+<p align="right">*필수입력사항</p>
+<hr> <!--줄 생성-->
+
+<!--기본 입력 사항-->
+<p align="center">아이디* <input type="text" id = "userid" placeholder="아이디 입력해주세요"><br><br></p>
+<p align="center">비밀번호*<input type="password" id = "pw" placeholder="비밀번호를 입력해주세요"><br><br></p>
+<p align="center">비밀번호확인*<input type="password" id = "pwcheck" placeholder="비밀번호를 한번 더 입력해주세요"><br><br></p>
+<p align="center">이름* <input type="text" id = "username" placeholder="이름을 입력해 주세요"><br><br></p>
+<p align="center">이메일* <input type="text" placeholder="예:marketkurly                 @">
+  <!--선택 select, option을 활용해서 선택할 수 있다-->
+  <select>
+  <option>&nbsp;naver.com</option>
+  <option>&nbsp;gmail.com</option>
+  <option>&nbsp;hanmail.net</option>
+  <option>&nbsp;kakao.com</option>
+  <option>&nbsp;daum.net</option>
+  <option>&nbsp;hotmail.com</option>
+  <option>&nbsp;yahoo.co.kr</option>
+  <option> &nbsp;&nbsp;&nbsp;직접 입력</option>
+  </select><br><br>
+</p>
+<!--type="radio" 함수로 동그란 체크박스 생성-->
+<p align="center">휴대폰*<input type="text" placeholder="숫자만 입력해주세요.">
+<input type="button" value="인증번호 받기"><br><br></p>
+<p align="center">주소* <input type="button" value="주소 검색"></p>
+<h6><p align="center">배송지에 따라 상품 정보가 달라질 수 있습니다.</p></h6>
+<p align="center">성별 <input type="radio" name='gender'>남자
+<input type="radio" name="gender">여자
+<input type="radio" name="gender">선택안함
+<br><br></p>
+<p align="center">생년월일 <input type="text" placeholder="YYYY"><input type="text" placeholder="MM"><input type="text" placeholder="DD"><br><br>
+추가입력 사항<input type="radio" name="button">추천인 아이디 입력<br></p>
+<p align="center"><input type="text" placeholder="추천인 아이디 입력"><input type="button" value="아이디 확인"></p>
+<h6><p align="center">
+  가입 후 7일 이내 첫 주문 배송완료 시, 친구초대 적립금이 지급됩니다.<br>
+  ID 입력시, 대소문자 및 띄어쓰기에 유의 부탁드립니다.<br>
+  가입 이후는 수정이 불가능합니다.
+</p></h6>
+<hr>
+
+이용약관동의* <h4><p align="center"><input type="radio" name="agree"> 전체 동의합니다.</p></h4><h6><p align="center">선택항목에 동의하지 않은 경우도 회원가입 및 일반적인 서비스를 이용할 수 있습니다.</p></h6>
+<p align="center"><input type="radio" name="agree">이용약관 동의(필수)<br></p>
+<p align="center"><input type="radio" name="agree">개인정보 수집, 이용 동의(필수)<br></p>
+<p align="center"><input type="radio" name="agree">마케팅 광고 활용을 위한 수집 및 이용 동의(선택)<br></p>
+<p align="center"><input type="radio" name="agree">무료배송, 할인쿠폰 등 혜택/정보 수신 동의(선택)<br></p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p align="center"><input type="radio" type="es">SMS
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="radio" type="es">이메일<br></p>
+<p align="center"><input type="radio" type="agree">본인은 만 14세 이상입니다.(필수)<br></p>
+
+<p align="center"><input type="button" value="가입하기"
+onclick="checkSignup()">
+</p>
+
+</form>
+<script src="js.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body{
+    font-family: 맑은 고딕;
+}
+
+input{
+    font-weight: bold;
+    padding:5px 10px;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+
+
+a:hover{
+    color:blue;
+}
+
+
+.menu input{
+    margin:10px;
+    padding:10px;
+    background-color: lightblue;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+details{
+    margin:50px 0;
+}
+
+.topbtn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
+
+.mb {
+    font-size : 20px;
+    font-weight : bold;
+    padding : 5px 10px;
+    border : 2px solid black;
+    border-radius : 10px;
+}

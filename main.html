@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css.css">
+<script src="js.js"></script>
+<title>Tech Recommend Store</title>
+
+<style>
+.topmenu{
+    text-align: right;
+}
+
+.topmenu input{
+    margin-left: 10px;
+}
+
+.menu{
+    text-align:center;
+    margin-top:20px;
+}
+
+.menu input{
+    margin:10px;
+}
+</style>
+
+</head>
+
+
+<body>
+
+<!-- 제목 -->
+<a href="main.html"><h1 align="center">Tech Recommend Store</h1></a>
+
+<p align="center">인기가 많은 전자기기 상품을 한 곳에서 추천 받는 사이트입니다.</p>
+
+
+<!-- 로그인 회원가입 -->
+<div class="topmenu">
+<input type="button" value="로그인"
+onclick="location.href='로그인.html'">
+
+<input type="button" value="회원가입"
+onclick="location.href='회원가입.html'">
+</div>
+
+
+
+<hr>
+
+<!-- 카테고리 -->
+<div class="menu">
+
+<a href="#keyboard">
+<input type="button" value="키보드">
+</a>
+
+<a href="#mouse">
+<input type="button" value="마우스">
+</a>
+
+<a href="#monitor">
+<input type="button" value="모니터">
+</a>
+
+<a href="#headset">
+<input type="button" value="헤드셋">
+</a>
+
+</div>
+
+<hr>
+
+<br><br>
+
+<!-- 추천 상품 -->
+<table width="100%">
+<tr>
+
+<td align="center" width="30%"> 
+<img src="images/mouse/G102.jpg" width="30%">
+</td>
+
+<td align="center" width="40%">
+<h2 >전체 추천 상품</h2>
+
+<p align="center">
+<a href="https://www.coupang.com/vp/products/6011227725?itemId=28238141798&vendorItemId=95239302412&q=G102+%EB%A7%88%EC%9A%B0%EC%8A%A4&searchId=2203f3777080856&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=moh5sdhz" target="_blank"> 로지텍 G102 마우스 <br><br></a>
+
+<a href="https://www.coupang.com/vp/products/7975473322?itemId=22106788773&vendorItemId=89153729981&q=%EC%97%A1%EC%BD%94%20%ED%82%A4%EB%B3%B4%EB%93%9C&searchId=46b28dc62100298&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=moh5z3uc" target="_blank">앱코 기계식 키보드<br><br></a>
+
+<a href="https://www.coupang.com/vp/products/8187823028?itemId=23992760086&vendorItemId=90445579718&pickType=COU_PICK&q=lg%2027%EC%9D%B8%EC%B9%98%20%EB%AA%A8%EB%8B%88%ED%84%B0&searchId=646839fd5649823&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=moh5xjl1" target="_blank">LG 27인치 모니터</a>
+</p>
+</td>
+
+<td align="center" width="30%">
+<img src="images/keyboard/앱코 K660.jpg" width="180">
+</td>
+
+</tr>
+</table>
+
+
+<br><br><br><br>
+
+
+<h2 align="center">사이트에 대해</h2>
+<p align="center">
+Tech Recommend Store는 다양한 전자기기를 추천하는 사이트입니다.<br>
+키보드, 마우스, 모니터, 헤드셋 등 인기 상품을 카테고리별로 정리했습니다.<br><br>
+
+각 상품의 특징과 장점을 간단하게 확인할 수 있으며,<br>
+구매 링크를 통해 원하는 상품 페이지로 바로 이동할 수 있습니다.<br><br>
+
+가성비 제품, 인기 제품, 사무용 제품 등<br>
+사용 목적에 맞는 상품을 쉽게 찾을 수 있습니다.
+</p>
+
+
+<br><br><br><br><br>
+<!-- 키보드 -->
+<h2 id="keyboard">키보드 상품</h2>
+<details>
+<summary>앱코 K660 - 가성비 추천</summary>
+<img src="images/keyboard/앱코 K660.jpg" width="200"><br><br>
+<p>무난한 가격과 빠른 반응속도를 갖춘 인기 기계식 키보드입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=5221479" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>COX CK87 - 게이밍 인기 제품</summary>
+<img src="images/keyboard/COX CK87.jpg" width="200"><br><br>
+<p>텐키리스 배열로 공간 활용이 좋고 타건감이 뛰어난 제품입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=11063505" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>로지텍 MX Keys - 사무용 추천</summary>
+<img src="images/keyboard/mx keys.jpg" width="200"><br><br>
+<p>조용한 키감과 편안한 타이핑으로 업무용으로 적합한 프리미엄 키보드입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=20437697" target="_blank">구매하러 가기</a></p>
+</details>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<!-- 마우스 -->
+<h2 id="mouse">마우스 상품</h2>
+<details>
+<summary>로지텍 G102 마우스 - 가성비 추천</summary>
+<img src="images/mouse/G102.jpg" width="200"><br><br>
+<p>정확한 센서 성능과 가벼운 무게로 입문용 게이밍 마우스로 인기가 많습니다. - &nbsp;<a href="https://www.coupang.com/vp/products/6011227725?itemId=28238141798&vendorItemId=95239302412&q=G102+%EB%A7%88%EC%9A%B0%EC%8A%A4&searchId=2203f3777080856&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=moh5sdhz" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>레이저 DeathAdder - FPS 추천</summary>
+<img src="images/mouse/DeathAdder.jpg" width="200"><br><br>
+<p>인체공학 디자인으로 장시간 사용이 편하여 FPS 게임 유저에게 인기 있는 제품입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=12333011" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>로지텍 MX Master - 업무용 추천</summary>
+<img src="images/mouse/MX Master.jpg" width="200"><br><br>
+<p>편안한 그립감과 다양한 기능 버튼으로 생산성이 높은 업무용 마우스입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=17171645" target="_blank">구매하러 가기</a></p>
+</details>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<!-- 모니터 -->
+<h2 id="monitor">모니터 상품</h2>
+
+<details>
+<summary>LG 27인치 모니터- 무난한 국민 모니터</summary>
+<img src="images/monitor/LG 27M.png" width="200"><br><br>
+<p>선명한 화면과 안정적인 품질로 가장 많이 선택되는 기본형 모니터입니다. - &nbsp;<a href="https://www.coupang.com/vp/products/8187823028?itemId=23992760086&vendorItemId=90445579718&pickType=COU_PICK&q=lg%2027%EC%9D%B8%EC%B9%98%20%EB%AA%A8%EB%8B%88%ED%84%B0&searchId=646839fd5649823&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=moh5xjl1" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>삼성 24인치 - 학생용 추천</summary>
+<img src="images/monitor/Samsung 24M.jpg" width="200"><br><br>
+<p>적당한 크기와 합리적인 가격으로 공부용, 일반용으로 적합합니다. - &nbsp;<a href="https://www.ssg.com/item/itemView.ssg?itemId=1000541173458" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>한성 144Hz - 게이밍 추천</summary>
+<img src="images/monitor/한성144hz.jpg" width="200"><br><br>
+<p>높은 주사율로 부드러운 화면 전환이 가능해 게임용으로 인기가 많습니다. - &nbsp;<a href="https://www.coupang.com/vp/products/8715387848" target="_blank">구매하러 가기</a></p>
+</details>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<!-- 헤드셋 -->
+<h2 id="headset">헤드셋 상품</h2>
+
+<details>
+<summary>LED USB 게이밍 헤드셋 - 가성비 추천</summary>
+<img src="images/headset/LED USB headset.jpg" width="200"><br><br>
+<p>화려한 LED 효과와 기본 성능을 갖춘 가성비 게이밍 헤드셋입니다. - &nbsp;<a href="https://www.coupang.com/vp/products/7748812277?itemId=20866598423&vendorItemId=87933945997&q=LED%20USB%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%ED%97%A4%EB%93%9C%EC%85%8B&searchId=7a2a5cc4108206&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=mohddedi" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>앱코 HACKER - 가성비 추천</summary>
+<img src="images/headset/앱코 HACKER.jpg" width="200"><br><br>
+<p>저렴한 가격에 무난한 음질과 마이크 성능을 제공하는 제품입니다. - &nbsp;<a href="https://search.danawa.com/dsearch.php?query=%EC%95%B1%EC%BD%94%ED%95%B4%EC%BB%A4%ED%97%A4%EB%93%9C%EC%85%8B" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>레이저 Kraken - 게이밍 인기 제품</summary>
+<img src="images/headset/레이저 Kraken.jpg" width="200"><br><br>
+<p>풍부한 사운드와 편안한 착용감으로 게이머들에게 꾸준히 사랑받는 제품입니다. - &nbsp;<a href="https://prod.danawa.com/info/?pcode=16255412" target="_blank">구매하러 가기</a></p>
+</details>
+
+<details>
+<summary>로지텍 G435 - 무선 추천</summary>
+<img src="images/headset/로지텍 G435.jpg" width="200"><br><br>
+<p>가벼운 무게와 무선 연결 기능으로 자유롭게 사용할 수 있는 헤드셋입니다. - &nbsp;<a href="https://hottracks.kyobobook.co.kr/gift/detail/S000055611645" target="_blank">구매하러 가기</a></p>
+</details>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<div class="topbtn">
+<a href="#">맨 위로 이동</a>
+</div>
+
+
+<script src="js.js"></script>
+
+</body>
+</html>
